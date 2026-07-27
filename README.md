@@ -1,33 +1,63 @@
-<h1 align="center">Hi 👋, I'm Abdur Rehman Shafqat</h1>
-<h3 align="center">Software Engineer | AI Builder | Computer Vision Enthusiast</h3>
+<h1 align="center">Abdur Rehman Shafqat</h1>
+<h3 align="center">AI Engineer — production computer vision, edge deployment, and applied LLM systems</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=abdurehmanshafqat&label=Profile%20views&color=0e75b6&style=flat" alt="abdurehmanshafqat" /> </p>
-
-
-- 🔭 I’m currently working on **production-grade computer vision systems for the manufacturing industry.**
-
-- 🌱 I’m currently learning **Model optimization, tracking algorithms, and edge AI deployment.**
-
-- 👯 I’m looking to collaborate on **Computer Vision | Edge AI Systems**
-
-- 🤝 I’m looking for help with **Building automation & production-ready AI pipelines**
-
-- 💬 Ask me about **Paddle OCR, Detection algorithms and Trackers**
-
-- 📫 How to reach me **abdurrehmanshafqat311@gmail.com**
-
-- 📄 Know about my experiences [[Resume]](https://drive.google.com/file/d/15EYyYEZxwZHTctx8JszmEPewiGp7i1WF/view?usp=sharing)
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/abdurrehman311" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="abdurrehman311" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/abdurehmanshafqat" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abdurehmanshafqat" height="30" width="40" /></a>
-<a href="https://instagram.com/abdurehmanshafqat" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="abdurehmanshafqat" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://linkedin.com/in/abdurehmanshafqat"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.elastic.co" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="icons/Flask.png" alt="flask" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.elastic.co/kibana" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="kibana" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="icons/Adobe_XD_CC_icon.svg.png" alt="xd" width="40" height="40"/> </a> </p>
+---
 
+I build computer vision systems that run on factory floors, not in notebooks. Currently an AI Engineer at
+**ThingTrax**, where I ship real-time detection, tracking, and OCR pipelines to manufacturing clients in food
+& beverage, packaging, and plastics — running on GigE cameras and NVIDIA Jetson edge hardware.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=abdurehmanshafqat&" alt="abdurehmanshafqat" /></p>
+**What that looks like in practice:**
+
+- Cut end-to-end decision latency **57% (30 ms → 13 ms)** on a detection + OCR + reject pipeline
+- Raised positioning accuracy **75% → 95%** by moving from axis-aligned boxes to OBB + instance segmentation
+- Tuned and debugged multi-object trackers in production — ByteTrack, SORT, and centroid-based
+- Built zero-downtime GPU model hot-swapping across live camera processes
+- Deployed and optimized models on Jetson AGX Xavier / Orin with CUDA and TensorRT
+
+Lately I've been working outward from vision into applied LLM systems — RAG architecture, vector search,
+agentic workflows, and the evaluation tooling that keeps them honest.
+
+---
+
+### 🔧 What I work with
+
+**Vision** — YOLO (v8/v11/YOLOE) · OBB · Instance segmentation · OpenCV · PaddleOCR / RapidOCR
+**Tracking** — ByteTrack · SORT · Centroid tracking · Multi-object tracking & line-crossing counting
+**Edge & Deploy** — NVIDIA Jetson (AGX Xavier, Orin) · TensorRT · CUDA · ONNX · Docker · Linux · systemd
+**ML** — PyTorch · TensorFlow · scikit-learn · NumPy · Pandas
+**LLM & RAG** — LLM APIs · Retrieval-Augmented Generation · Vector databases · Agentic workflows · Evals
+**Backend & Data** — Python · FastAPI · Flask · REST · MongoDB · SQL · AWS S3 · Azure IoT Hub
+**Hardware** — Arduino · Industrial PLCs in C (Crouzet, Arduino Opta) · MQTT / EMQX · GigE cameras
+
+---
+
+### 📌 Selected work
+
+| Project | What it does |
+|---|---|
+| **Zero-Shot Detection & Counting** | YOLOE visual-prompt detection + ByteTrack line-crossing counting — draw one box, count in real time, no training run |
+| **Label Validation + ERP** | Detection + OCR pipeline validating labels on the line, driving automatic rejection, bidirectionally synced with an ERP |
+| **ERP Anomaly Detection (RAG)** | Production data embedded into a vector DB and queried in natural language to surface manufacturing variance |
+| **DocSense** *(in progress)* | RAG over industrial technical documentation — chunking strategy, retrieval tuning, and an evaluation harness |
+| **Market Briefing Agent** | Daily pre-market analysis agent (LLM API + Telegram) running at ~$2–3/month |
+
+---
+
+### 🌱 Currently
+
+- Digging into model optimization, tracking algorithms, and edge inference performance
+- Building out RAG evaluation tooling — measuring grounding, not vibes
+- Open to collaborating on **computer vision** and **edge AI** projects
+
+**Ask me about:** PaddleOCR quirks, tracker tuning, or why your Jetson pipeline is slower than your laptop.
+
+---
+
+<p align="center">
+  <a href="mailto:abdurrehmanshafqat311@gmail.com">abdurrehmanshafqat311@gmail.com</a>
+</p>
